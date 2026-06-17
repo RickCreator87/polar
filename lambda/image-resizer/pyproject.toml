@@ -4,14 +4,14 @@ version = "0.0.0"
 readme = "README.md"
 requires-python = ">=3.13.0"
 dependencies = [
-"pillow>=12.0",
+"pillow>=12.2.0",
 "boto3>=1.38.30",
 "taskipy>=1.10.3",
 ]
 
 [dependency-groups]
 dev = [
-"pytest>=8.0",
+"pytest>=9.0.3",
 "mypy>=1.15",
 "boto3-stubs[s3]>=1.38.30",
 "types-Pillow>=10.0",
